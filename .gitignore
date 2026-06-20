@@ -1,0 +1,44 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.obj
+
+# Linker Files
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared libraries and DLLs
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables (Windows, macOS, Linux)
+*.exe
+*.out
+*.app
+
+# Debug symbols
+*.pdb
+*.dSYM/
+
+# VS Code specific directories and workspace files
+.vscode/
+*.code-workspace
+
+# Local history / Crash logs
+.history/
+*.log
